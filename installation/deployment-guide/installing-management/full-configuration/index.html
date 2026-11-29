@@ -4843,6 +4843,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../reference/helm/superphenix-console/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  superphenix-console
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../reference/helm/superphenix-controller/" class="md-nav__link">
         
   
@@ -5978,6 +6005,7 @@ If you're installing the management on a standalone cluster and wish for certifi
 </table>
 <h3 id="console">Console</h3>
 <p><code>apps.superphenix-console.values.domain</code> is the public name of the console. Ingress is enabled and serves <code>/</code> on that host.</p>
+<p>The full list of configuration options can be found here: <a data-preview="" href="../../../../reference/helm/superphenix-console/">Helm Reference</a> - <a href="https://github.com/super-phenix/console-ui/blob/main/deployment/superphenix-console/values.yaml">Values.yaml</a></p>
 <h3 id="api">API</h3>
 <p>The API ingress is enabled on the console domain at <code>/api</code>. It connects to PostgreSQL with the password from the <code>postgres</code> application:</p>
 <ul>
@@ -5986,6 +6014,7 @@ If you're installing the management on a standalone cluster and wish for certifi
 </ul>
 <p><code>userIsActiveOnCreate</code> defaults to <code>true</code>, so a self-service registration can sign in immediately. <a data-preview="" href="../../../../operations/management/validating-users/">Validating users manually</a> holds new accounts until an administrator activates them. <a data-preview="" href="../../../../operations/accessing-superphenix/">Accessing Superphenix</a> describes the login page.</p>
 <p>The chart's local AZ entry (<code>config.azs.local</code>) points the API at an in-cluster Superphenix controller named "Local AZ". Keep it when a hyperconverged AZ runs on this cluster. Set it to <code>null</code> when it does not, as in <a data-preview="" href="../management-outside-az/#prepare-the-operator-values">Installing outside an AZ</a>. Register any other AZ with <a data-preview="" href="../../../../operations/adding-an-az/">Add an availability zone</a>.</p>
+<p>The full list of configuration options can be found here: <a data-preview="" href="../../../../reference/helm/superphenix-api/">Helm Reference</a> - <a href="https://github.com/super-phenix/superphenix/blob/main/components/system/superphenix-api/values.yaml">Values.yaml</a></p>
 <h3 id="kratos">Kratos</h3>
 <p><code>apps.kratos.values.globalSecret</code> derives the default, cookie, and cipher secrets. Use a random string of at least 16 characters and set it before the first sync. Rotating it invalidates existing sessions.</p>
 <p>Kratos stores identities and sessions in the <code>kratos</code> database on the same PostgreSQL instance. The DSN is rendered from <code>apps.postgres.values.auth.password</code>.</p>

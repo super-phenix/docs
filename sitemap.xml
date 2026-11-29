@@ -304,6 +304,9 @@
         <loc>https://docs.superphenix.net/reference/helm/superphenix-api/</loc>
       </url>
       <url>
+        <loc>https://docs.superphenix.net/reference/helm/superphenix-console/</loc>
+      </url>
+      <url>
         <loc>https://docs.superphenix.net/reference/helm/superphenix-controller/</loc>
       </url>
       <url>
