@@ -85,7 +85,7 @@ Do not invent CLI flags, CRD fields, API names, UI labels, versions, default CID
 
 Use these names. They are the platform's, not generic cloud synonyms.
 
-- **Superphenix** (SPX). The project name has no accent. The French plant Superphénix may keep the accent when the home page explains the name.
+- **Superphenix** (SPX). The project name has no accent.
 - **Superphenix cluster**: a Kubernetes cluster, typically Talos Linux, registered with a `Cluster` custom resource.
 - **Availability zone (AZ)**: failure and placement domain for tenant resources. A stretched AZ stays near **2 ms** RTT. A **region** is only a label; it does not define peering or storage reach.
 - **Hyperconverged**: storage and virtualization on the same cluster. **Decoupled**: separate storage and workload clusters. The management plane is either **inside an AZ** or on a **dedicated management cluster**.
