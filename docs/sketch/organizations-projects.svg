@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title desc" style="color-scheme: light dark">
+  <title id="title">Organizations, projects, and availability zones</title>
+  <desc id="desc">An organization contains two projects. Project A has resources in AZ 1. Project B has resources in AZ 1 and AZ 2.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .fg { fill: #000000; fill: light-dark(#000000, #ffffff); }
+      .inv { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .box, .dark, .region, .edge { stroke: #000000; stroke: light-dark(#000000, #ffffff); }
+      .box { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .dark { fill: #000000; fill: light-dark(#000000, #ededed); }
+      .region { fill: none; stroke-dasharray: 3 3; }
+      .edge { fill: none; stroke-dasharray: 8 8; }
+      .shadow { filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px); }
+      text { font: bold 14px Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect class="bg" width="100%" height="100%"/>
+  <rect class="box shadow" x="173.5" y="10.5" width="150" height="50" rx="7.5"/>
+  <text class="fg" x="248" y="40" text-anchor="middle">Organization</text>
+  <rect class="box shadow" x="10.5" y="214.5" width="370" height="110" rx="16.5"/>
+  <rect class="box shadow" x="400.5" y="214.5" width="190" height="110" rx="16.5"/>
+  <text class="fg" x="26" y="237" text-anchor="start">AZ 1</text>
+  <text class="fg" x="416" y="237" text-anchor="start">AZ 2</text>
+  <rect class="box shadow" x="33.5" y="114.5" width="150" height="50" rx="7.5"/>
+  <text class="fg" x="108" y="144" text-anchor="middle">Project A</text>
+  <rect class="box shadow" x="313.5" y="114.5" width="150" height="50" rx="7.5"/>
+  <text class="fg" x="388" y="144" text-anchor="middle">Project B</text>
+  <rect class="box shadow" x="30.5" y="250.5" width="156" height="58" rx="8.7"/>
+  <text class="fg" x="108" y="275" text-anchor="middle">Project A</text>
+  <text class="fg" x="108" y="293" text-anchor="middle">resources</text>
+  <rect class="box shadow" x="205.5" y="250.5" width="156" height="58" rx="8.7"/>
+  <text class="fg" x="283" y="275" text-anchor="middle">Project B</text>
+  <text class="fg" x="283" y="293" text-anchor="middle">resources</text>
+  <rect class="box shadow" x="417.5" y="250.5" width="156" height="58" rx="8.7"/>
+  <text class="fg" x="495" y="275" text-anchor="middle">Project B</text>
+  <text class="fg" x="495" y="293" text-anchor="middle">resources</text>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 248 60 L 248 87 L 108 87 L 108 108"/><path class="fg" d="M 108 113 L 104.5 106 L 108 108 L 111.5 106 Z"/></g>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 248 60 L 248 87 L 388 87 L 388 108"/><path class="fg" d="M 388 113 L 384.5 106 L 388 108 L 391.5 106 Z"/></g>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 108 164 L 108 244"/><path class="fg" d="M 108 249 L 104.5 242 L 108 244 L 111.5 242 Z"/></g>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 388 164 L 388 189 L 283 189 L 283 244"/><path class="fg" d="M 283 249 L 279.5 242 L 283 244 L 286.5 242 Z"/></g>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 388 164 L 388 189 L 495 189 L 495 244"/><path class="fg" d="M 495 249 L 491.5 242 L 495 244 L 498.5 242 Z"/></g>
+</svg>

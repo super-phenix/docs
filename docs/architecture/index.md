@@ -1,48 +1,56 @@
 # Architecture overview
 
-This page describes how Superphenix is organized: **Superphenix clusters**, how they are grouped into **availability zones (AZs)** and **regions**, tenant **organizations** and **projects**, where resources live, and how disaster recovery fits in. For deployment layouts and management placement, see [Deployment topology](deployment-topology.md). For infrastructure planning, see [Hardware requirements](hardware-requirements.md) and [Network requirements](network-requirements.md).
+This page introduces the terms used across the documentation. To choose a layout, see [Deployment topology](deployment-topology.md). To plan the infrastructure, see [Hardware requirements](hardware-requirements.md) and [Network requirements](network-requirements.md).
 
-## Superphenix clusters
+## Platform at a glance
 
-A **Superphenix cluster** is a **Kubernetes cluster** (typically Talos Linux) on which the Superphenix stack runs. The management plane discovers and operates each cluster through a **`Cluster` custom resource** that declares its **topology**, **geography**, and **connection** details.
+The **management plane** operates the **Superphenix clusters** in each **availability zone (AZ)**. A **region** groups AZs. In this example, AZ 1 is hyperconverged and AZ 2 is decoupled.
 
-Each cluster uses one of two **deployment topologies**:
+![The management plane operates a hyperconverged AZ and a decoupled AZ in the same region](../sketch/platform-overview.svg)
 
-- **Hyperconverged**: storage and workload on the **same** cluster; the simplest layout, usually one cluster per AZ.
-- **Decoupled**: clusters are dedicated to **storage** or **virtualization**; an AZ can therefore comprise **several** Superphenix clusters (for example, one storage cluster and one or more workload clusters).
+## Management plane {#management-plane}
+
+The **management plane** provides the **web console** and **GitOps** (deployment and sync from Git). It handles the **bootstrap**, **installation**, and **upgrades** of the AZs. Operators and tenants use it to interact with the platform.
+
+It runs inside an AZ or on a dedicated management cluster. See [Management plane placement](deployment-topology.md#management-plane).
+
+## Superphenix clusters {#superphenix-clusters}
+
+A **Superphenix cluster** is a **Kubernetes cluster** (typically Talos Linux) that runs the Superphenix stack. The management plane discovers and operates it through a **`Cluster` custom resource**, which declares its **topology**, **geography**, and **connection** details.
+
+Each AZ uses one of two **deployment topologies**:
+
+- **Hyperconverged**: virtualization, software-defined networking, and storage run on the **same** cluster. There is usually one cluster per AZ.
+- **Decoupled** (traditional): each cluster is dedicated to **storage** or **virtualization** (a workload cluster). An AZ can contain several clusters.
+
+To choose between them, see [Hyperconverged vs decoupled](deployment-topology.md#hyperconverged-vs-decoupled).
 
 ## Availability zones
 
-An **availability zone (AZ)** is a **logical grouping** of Superphenix clusters. Clusters in an AZ are treated as one unit of capacity and failure domain for placing tenant resources (VMs, networks, volumes).
+An **availability zone (AZ)** is a **logical grouping** of Superphenix clusters. It is one unit of capacity and one failure domain for tenant resources. All its clusters have the same `region` and `availabilityZone` values. In a decoupled AZ, the workload clusters connect to the storage backends defined for that zone.
 
-In a **hyperconverged** AZ, a single cluster usually runs virtualization, software-defined networking, and storage together. In a **decoupled** AZ, storage and workload tiers are separate Kubernetes clusters registered under the same `availabilityZone`; workload clusters connect to the storage backends defined for that zone.
-
-An AZ may **span multiple nearby datacenters** (a stretched AZ) only when inter-site latency stays very low; aim for about **2 ms round-trip** or less between sites (same campus or metro). Higher latency undermines storage replication, control-plane stability, and VM networking; use **separate AZs** in the same **region** instead. Assign every cluster in the AZ the same `region` and `availabilityZone` values. See [Stretched AZ latency guidance](network-requirements.md#stretched-az-latency-guidance).
+A **stretched AZ** spans nearby datacenters (same campus or metro). Aim for about **2 ms round-trip** or less between sites. If latency is higher, use separate AZs in the same region. See [Stretched AZ latency guidance](network-requirements.md#stretched-az-latency-guidance).
 
 ## Regions
 
-A **region** is primarily a **label** for grouping availability zones. It is an organizational indicator only; it does **not** by itself define failure domains, peering scope, storage reachability, or other platform behavior.
+A **region** is a **label** for grouping AZs. It does **not** define failure domains or other platform behavior:
 
-**AZ peering** for mirroring, backups, and disaster recovery can be configured **within a region or across regions**. Region boundaries do not limit where peers can be established.
+- **AZ peering** for mirroring, backups, and disaster recovery can be configured **within a region or across regions**.
+- **Storage** can be consumed across AZs when sites are **close enough** in latency and network terms, for example between nearby hyperconverged AZs. This depends on proximity and topology, not on the region.
 
-**Storage** can be consumed across AZs when sites are **close enough** in latency and network terms; for example between nearby **hyperconverged** AZs. That is a proximity and topology constraint, not a regional one; how AZs are labeled does not gate whether storage can be shared or attached across zones.
+## Organizations and projects {#organizations-and-projects}
 
-## Organizations and projects
+- An **organization** is the top-level container for users and projects. Users are assigned to organizations and have **roles on projects** (e.g. viewer, editor, admin). Access control applies to the organization and to each project.
+- A **project** belongs to an organization and contains **resources** (VMs, disks, networks, and so on). Each resource belongs to a project and is placed in an AZ. One project can have resources in **multiple AZs**.
 
-Superphenix uses a two-level hierarchy for tenant isolation and resource grouping:
+[Quotas](../features/multi-tenancy/quotas.md) limit CPU, memory, and disk for the organization, then for each project and availability zone.
 
-- **Organizations**: Top-level container. Users are assigned to organizations and receive roles that apply to the projects within that organization.
-- **Projects**: Live inside an organization. Projects are where **resources** (VMs, networks, volumes, etc.) are created and stored. All resources are scoped to a project.
+In this example, Project A has resources in AZ 1, and Project B has resources in both AZs.
 
-Users are assigned to **organizations** and have **roles on projects** (e.g. viewer, editor, admin). Access control is applied on the organization and on each project, so teams can share an organization while keeping project boundaries clear. [Quotas](../features/multi-tenancy/quotas.md) limit CPU, memory, and disk for the organization, then for each project and availability zone.
-
-## Resources and availability zones
-
-- **Resources** (VMs, disks, networks, and so on) are **located in availability zones (AZs)**. When you create a resource, it is placed in an AZ.
-- **One project can contain resources from multiple AZs.** A project is not tied to a single AZ; you can have VMs in AZ A and AZ B, and storage in both, all under the same project. That makes it easy to spread workloads or to use different AZs for different purposes within the same project.
-
-So: **organizations** contain **projects**; **projects** contain **resources**; **resources** live in **AZs**, and a project can span many AZs.
+![An organization with two projects: Project A has resources in AZ 1, and Project B has resources in AZ 1 and AZ 2](../sketch/organizations-projects.svg)
 
 ## Disaster recovery
 
-Disaster recovery is configured **between AZs**. You can set up synchronization or backup so that the data and resources of an **entire project** are replicated or backed up from one AZ to another. That allows failover or restore at the project level: if one AZ is unavailable, you can bring the project’s resources up in another AZ that has been receiving the sync or backups.
+Disaster recovery is configured **between AZs**: you can replicate or back up the data and resources of an **entire project** from one AZ to another. If the first AZ is unavailable, you can bring the project's resources up in the other.
+
+![A project in AZ 1 replicated or backed up to AZ 2](../sketch/disaster-recovery.svg)
