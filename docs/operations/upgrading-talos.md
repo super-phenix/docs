@@ -12,12 +12,13 @@ The following procedure details the upgrade process for a decoupled AZ.
 ## Before upgrading
 - The upgrade has to be done **node by node** to avoid any potential quorum loss. Only continue to the next node after the current one is done upgrading.
 - Use an appropriate **upgrade path** between your current and desired OS versions. For example, if you are currently on Talos 1.11.5 and wish to upgrade to 1.13.6, the recommended path would be:
-  
-  1. Upgrade from 1.11.5 to 1.11.x (latest 1.11 patch release)
-  2. Upgrade from 1.11.x to 1.12.y (latest 1.12 patch release)
-  3. Upgrade from 1.12.y to 1.13.6
-  
-  Keep in mind that this means each node will have to be rebooted 3 times (in this example).
+
+      1. Upgrade from 1.11.5 to 1.11.x (latest 1.11 patch release)
+      2. Upgrade from 1.11.x to 1.12.y (latest 1.12 patch release)
+      3. Upgrade from 1.12.y to 1.13.6
+    
+    Keep in mind that this means each node will have to be rebooted 3 times (in this example).
+
 - To avoid large version gaps between nodes, try to upgrade all nodes together to one version in the path before continuing to the next version.
 
 
