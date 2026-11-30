@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="144" viewBox="0 0 600 144" role="img" aria-labelledby="title desc" style="color-scheme: light dark">
+  <title id="title">Disaster recovery between availability zones</title>
+  <desc id="desc">AZ 1 sends a project, including its data and resources, to AZ 2 by replication or backup.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .fg { fill: #000000; fill: light-dark(#000000, #ffffff); }
+      .inv { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .box, .dark, .region, .edge { stroke: #000000; stroke: light-dark(#000000, #ffffff); }
+      .box { fill: #ffffff; fill: light-dark(#ffffff, #121212); }
+      .dark { fill: #000000; fill: light-dark(#000000, #ededed); }
+      .region { fill: none; stroke-dasharray: 3 3; }
+      .edge { fill: none; stroke-dasharray: 8 8; }
+      .shadow { filter: drop-shadow(light-dark(rgba(0, 0, 0, 0.25), rgba(237, 237, 237, 0.25)) 2px 3px 2px); }
+      text { font: bold 14px Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect class="bg" width="100%" height="100%"/>
+  <rect class="box shadow" x="10.5" y="10.5" width="210" height="116" rx="17.4"/>
+  <rect class="box shadow" x="380.5" y="10.5" width="210" height="116" rx="17.4"/>
+  <text class="fg" x="26" y="33" text-anchor="start">AZ 1</text>
+  <text class="fg" x="396" y="33" text-anchor="start">AZ 2</text>
+  <rect class="box shadow" x="30.5" y="46.5" width="170" height="60" rx="9.0"/>
+  <text class="fg" x="115" y="72" text-anchor="middle">Project</text>
+  <text class="fg" x="115" y="90" text-anchor="middle">data + resources</text>
+  <rect class="box shadow" x="400.5" y="46.5" width="170" height="60" rx="9.0"/>
+  <text class="fg" x="485" y="72" text-anchor="middle">Project copy</text>
+  <text class="fg" x="485" y="90" text-anchor="middle">data + resources</text>
+  <g transform="translate(0.5,0.5)"><path class="edge" d="M 200 76 L 394 76"/><path class="fg" d="M 399 76 L 392 72.5 L 394 76 L 392 79.5 Z"/></g>
+  <text class="fg" x="300" y="65" text-anchor="middle">replication or backup</text>
+</svg>
