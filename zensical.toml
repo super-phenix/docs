@@ -139,6 +139,7 @@ nav = [
       { "Using local storage" = "operations/storage/using-local-storage.md" }
     ]},
     { "Cluster backup and recovery" = "operations/etcd-talos-backup.md" },
+    { "Upgrading Talos" = "operations/upgrading-talos.md" },
     { "Limitations" = "operations/limitations.md" }
   ]},
   { "Reference" = [
