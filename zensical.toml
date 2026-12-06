@@ -93,6 +93,10 @@ nav = [
       { "Create a virtual machine" = "user-guides/virtual-machines/create-a-vm.md" },
       { "Expose a VM with an Elastic IP" = "user-guides/virtual-machines/expose-with-eip.md" }
     ]},
+    { "Storage" = [
+      { "Overview" = "user-guides/storage/index.md" },
+      { "Create a backup" = "user-guides/storage/create-a-backup.md" }
+    ]},
     { "Organization" = [
       { "Overview" = "user-guides/organization/index.md" },
       { "Read the audit log" = "user-guides/organization/audit-log.md" }

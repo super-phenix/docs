@@ -34,6 +34,14 @@ A first virtual machine you can reach from the Internet follows this order:
 
     [:octicons-arrow-right-24: Virtual machines](virtual-machines/index.md)
 
+-   :lucide-hard-drive:{ .lg .middle } **Storage**
+
+    ---
+
+    Scheduled backups of your VMs and their disks.
+
+    [:octicons-arrow-right-24: Storage](storage/index.md)
+
 -   :lucide-users:{ .lg .middle } **Organization**
 
     ---
