@@ -160,6 +160,12 @@
         <loc>https://docs.superphenix.net/operations/etcd-talos-backup/</loc>
       </url>
       <url>
+        <loc>https://docs.superphenix.net/operations/kaas/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/operations/kaas/installation/</loc>
+      </url>
+      <url>
         <loc>https://docs.superphenix.net/operations/kernel-optimization/automated-tuning/</loc>
       </url>
       <url>
@@ -239,21 +245,6 @@
       </url>
       <url>
         <loc>https://docs.superphenix.net/operations/storage/using-local-storage/</loc>
-      </url>
-      <url>
-        <loc>https://docs.superphenix.net/paas/kaas/</loc>
-      </url>
-      <url>
-        <loc>https://docs.superphenix.net/paas/kaas/advanced-configuration/</loc>
-      </url>
-      <url>
-        <loc>https://docs.superphenix.net/paas/kaas/basic-operations/</loc>
-      </url>
-      <url>
-        <loc>https://docs.superphenix.net/paas/kaas/disaster-recovery/</loc>
-      </url>
-      <url>
-        <loc>https://docs.superphenix.net/paas/kaas/network-configuration/</loc>
       </url>
       <url>
         <loc>https://docs.superphenix.net/reference/</loc>
@@ -353,6 +344,21 @@
       </url>
       <url>
         <loc>https://docs.superphenix.net/user-guides/organization/audit-log/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/user-guides/paas/kaas/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/user-guides/paas/kaas/advanced-configuration/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/user-guides/paas/kaas/basic-operations/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/user-guides/paas/kaas/disaster-recovery/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/user-guides/paas/kaas/network-configuration/</loc>
       </url>
       <url>
         <loc>https://docs.superphenix.net/user-guides/storage/</loc>
