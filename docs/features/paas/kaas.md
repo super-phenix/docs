@@ -4,7 +4,7 @@ Superphenix is designed to offer **Kubernetes as a Service (KaaS)** so tenants c
 
 Here are the links to the different KaaS documentation sections if you are looking for specific information:
 
-- [Installation](../../installation/deployment-guide/installing-paas/kaas.md)
+- [Operations](../../operations/kaas/index.md)
 - [User guides](../../user-guides/paas/kaas/index.md)
 
 ## Main features

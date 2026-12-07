@@ -39,10 +39,6 @@ nav = [
         { "Installing decoupled" = "installation/deployment-guide/installing-an-az/installing-decoupled.md" },
         { "Configure a cluster" = "installation/deployment-guide/installing-an-az/configuring-a-cluster.md" }
       ]},
-      { "Installing PaaS systems" = [
-        { "Overview" = "installation/deployment-guide/installing-paas/index.md" },
-        { "KaaS" = "installation/deployment-guide/installing-paas/kaas.md" },
-      ]}
     ]},
     { "Production recommendations" = "installation/production-recommendations.md" }
   ]},
@@ -137,6 +133,10 @@ nav = [
       { "Adding an object store" = "operations/storage/adding-an-object-store.md" },
       { "Configuring backups" = "operations/storage/configuring-backups.md" },
       { "Using local storage" = "operations/storage/using-local-storage.md" }
+    ]},
+    { "KaaS" = [
+      { "Overview" = "operations/kaas/index.md" },
+      { "Installation" = "operations/kaas/installation.md" }
     ]},
     { "Limitations" = "operations/limitations.md" }
   ]},
