@@ -8,7 +8,7 @@ repo_name = "super-phenix/superphenix"
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
-extra_javascript = ["javascripts/swagger.js"]
+extra_javascript = ["javascripts/swagger.js", "javascripts/home-carousel.js"]
 
 nav = [
   { "Home" = "home.md" },
@@ -48,6 +48,7 @@ nav = [
       { "Overview" = "features/compute/index.md" },
       { "Instance" = "features/compute/instance.md" },
       { "Instance Snapshot" = "features/compute/instance-snapshot.md" },
+      { "GPU" = "features/compute/gpu.md" },
     ]},
     { "Network" = [
       { "Overview" = "features/network/index.md" },
@@ -79,12 +80,17 @@ nav = [
     { "Network" = [
       { "Overview" = "user-guides/network/index.md" },
       { "Create a subnet with a NAT gateway" = "user-guides/network/create-a-subnet.md" },
+      { "Create a load balancer" = "user-guides/network/create-a-load-balancer.md" },
       { "Create a security group" = "user-guides/network/create-a-security-group.md" }
     ]},
     { "Virtual machines" = [
       { "Overview" = "user-guides/virtual-machines/index.md" },
       { "Create a virtual machine" = "user-guides/virtual-machines/create-a-vm.md" },
       { "Expose a VM with an Elastic IP" = "user-guides/virtual-machines/expose-with-eip.md" }
+    ]},
+    { "Storage" = [
+      { "Overview" = "user-guides/storage/index.md" },
+      { "Create a backup" = "user-guides/storage/create-a-backup.md" }
     ]},
     { "Organization" = [
       { "Overview" = "user-guides/organization/index.md" },
@@ -110,14 +116,20 @@ nav = [
       { "MFA and recovery" = "operations/management/mfa-and-recovery.md" },
       { "Setting super-admins" = "operations/management/super-admins.md" },
       { "Private availability zones" = "operations/management/private-azs.md" },
+      { "Default cloud-init" = "operations/management/default-cloud-init.md" },
       { "Custom CSS" = "operations/management/custom-css.md" },
-      { "Hardening exposed dashboards" = "operations/management/hardening-dashboards.md" }
+      { "Hardening exposed dashboards" = "operations/management/hardening-dashboards.md" },
+      { "Changing the ingress class" = "operations/management/changing-the-ingress-class.md" },
+      { "Configuring Postgres storage" = "operations/management/configuring-postgres-storage.md" }
     ]},
     { "Add an availability zone" = "operations/adding-an-az.md" },
     { "Add an organization quota" = "operations/adding-an-organization-quota.md" },
     { "Kernel optimization" = [
       { "Manual tuning" = "operations/kernel-optimization/manual-tuning.md" },
       { "Automated tuning" = "operations/kernel-optimization/automated-tuning.md" }
+    ]},
+    { "Compute" = [
+      { "Enabling GPU passthrough" = "operations/compute/gpu-passthrough.md" }
     ]},
     { "Network" = [
       { "Configure NAT gateways" = "operations/network/configure-nat-gateways.md" },
@@ -138,6 +150,7 @@ nav = [
       { "Overview" = "operations/kaas/index.md" },
       { "Installation" = "operations/kaas/installation.md" }
     ]},
+    { "Cluster backup and recovery" = "operations/etcd-talos-backup.md" },
     { "Limitations" = "operations/limitations.md" }
   ]},
   { "Reference" = [
@@ -159,6 +172,7 @@ nav = [
         { "superphenix-operator" = "reference/helm/superphenix-operator.md" },
         { "superphenix-system" = "reference/helm/superphenix-system.md" },
         { "superphenix-api" = "reference/helm/superphenix-api.md" },
+        { "superphenix-console" = "reference/helm/superphenix-console.md" },
         { "superphenix-controller" = "reference/helm/superphenix-controller.md" }
       ]},
       { "Components" = [
