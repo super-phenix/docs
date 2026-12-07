@@ -38,7 +38,7 @@ nav = [
         { "Installing hyperconverged" = "installation/deployment-guide/installing-an-az/installing-hyperconverged.md" },
         { "Installing decoupled" = "installation/deployment-guide/installing-an-az/installing-decoupled.md" },
         { "Configure a cluster" = "installation/deployment-guide/installing-an-az/configuring-a-cluster.md" }
-      ]}
+      ]},
     ]},
     { "Production recommendations" = "installation/production-recommendations.md" }
   ]},
@@ -66,13 +66,8 @@ nav = [
       { "Object Storage" = "features/storage/bucket.md" },
     ]},
     { "PaaS" = [
-      { "KaaS" = [
-        { "Overview" = "paas/kaas/index.md" },
-        { "Basic operations" = "paas/kaas/basic-operations.md" },
-        { "Advanced configuration" = "paas/kaas/advanced-configuration.md" },
-        { "Disaster recovery" = "paas/kaas/disaster-recovery.md" },
-        { "Network configuration" = "paas/kaas/network-configuration.md" }
-      ]}
+      { "Overview" = "features/paas/index.md" },
+      { "KaaS" = "features/paas/kaas.md" },
     ]},
     { "Multi-tenancy" = [
       { "Overview" = "features/multi-tenancy/index.md" },
@@ -100,6 +95,15 @@ nav = [
     { "Organization" = [
       { "Overview" = "user-guides/organization/index.md" },
       { "Read the audit log" = "user-guides/organization/audit-log.md" }
+    ]},
+    { "PaaS" = [
+      { "KaaS" = [
+        { "Overview" = "user-guides/paas/kaas/index.md" },
+        { "Basic operations" = "user-guides/paas/kaas/basic-operations.md" },
+        { "Advanced configuration" = "user-guides/paas/kaas/advanced-configuration.md" },
+        { "Disaster recovery" = "user-guides/paas/kaas/disaster-recovery.md" },
+        { "Network configuration" = "user-guides/paas/kaas/network-configuration.md" },
+      ]}
     ]}
   ]},
   { "Operations" = [
@@ -141,6 +145,10 @@ nav = [
       { "Adding an object store" = "operations/storage/adding-an-object-store.md" },
       { "Configuring backups" = "operations/storage/configuring-backups.md" },
       { "Using local storage" = "operations/storage/using-local-storage.md" }
+    ]},
+    { "KaaS" = [
+      { "Overview" = "operations/kaas/index.md" },
+      { "Installation" = "operations/kaas/installation.md" }
     ]},
     { "Cluster backup and recovery" = "operations/etcd-talos-backup.md" },
     { "Limitations" = "operations/limitations.md" }
