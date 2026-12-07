@@ -154,6 +154,9 @@
         <loc>https://docs.superphenix.net/operations/applying-configuration-changes/</loc>
       </url>
       <url>
+        <loc>https://docs.superphenix.net/operations/compute/container-disk-catalog/</loc>
+      </url>
+      <url>
         <loc>https://docs.superphenix.net/operations/compute/gpu-passthrough/</loc>
       </url>
       <url>
@@ -191,6 +194,9 @@
       </url>
       <url>
         <loc>https://docs.superphenix.net/operations/management/default-project-resources/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/operations/management/garbage-collection/</loc>
       </url>
       <url>
         <loc>https://docs.superphenix.net/operations/management/hardening-dashboards/</loc>
