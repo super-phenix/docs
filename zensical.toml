@@ -120,7 +120,8 @@ nav = [
       { "Custom CSS" = "operations/management/custom-css.md" },
       { "Hardening exposed dashboards" = "operations/management/hardening-dashboards.md" },
       { "Changing the ingress class" = "operations/management/changing-the-ingress-class.md" },
-      { "Configuring Postgres storage" = "operations/management/configuring-postgres-storage.md" }
+      { "Configuring Postgres storage" = "operations/management/configuring-postgres-storage.md" },
+      { "Cleaning up deleted projects" = "operations/management/garbage-collection.md" }
     ]},
     { "Add an availability zone" = "operations/adding-an-az.md" },
     { "Add an organization quota" = "operations/adding-an-organization-quota.md" },
@@ -129,7 +130,8 @@ nav = [
       { "Automated tuning" = "operations/kernel-optimization/automated-tuning.md" }
     ]},
     { "Compute" = [
-      { "Enabling GPU passthrough" = "operations/compute/gpu-passthrough.md" }
+      { "Enabling GPU passthrough" = "operations/compute/gpu-passthrough.md" },
+      { "Configuring the container disk catalog" = "operations/compute/container-disk-catalog.md" }
     ]},
     { "Network" = [
       { "Configure NAT gateways" = "operations/network/configure-nat-gateways.md" },
