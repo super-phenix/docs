@@ -202,10 +202,13 @@
         <loc>https://docs.superphenix.net/operations/management/hardening-dashboards/</loc>
       </url>
       <url>
-        <loc>https://docs.superphenix.net/operations/management/mfa-and-recovery/</loc>
+        <loc>https://docs.superphenix.net/operations/management/mfa/</loc>
       </url>
       <url>
         <loc>https://docs.superphenix.net/operations/management/private-azs/</loc>
+      </url>
+      <url>
+        <loc>https://docs.superphenix.net/operations/management/recovery-and-login-codes/</loc>
       </url>
       <url>
         <loc>https://docs.superphenix.net/operations/management/sending-emails/</loc>

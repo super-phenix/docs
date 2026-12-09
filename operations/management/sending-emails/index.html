@@ -27,7 +27,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.svg">
-      <meta name="generator" content="zensical-0.1.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -38,7 +38,7 @@
       
         
       
-      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.66234c7e.min.css">
       
         
           
@@ -65,7 +65,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -3400,14 +3400,41 @@
   
   
     <li class="md-nav__item">
-      <a href="../mfa-and-recovery/" class="md-nav__link">
+      <a href="../recovery-and-login-codes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  MFA and recovery
+  Account recovery and login codes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mfa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Multi-factor authentication
 
     
   </span>
@@ -6005,7 +6032,7 @@
 
 
 <h1 id="sending-emails">Sending emails</h1>
-<p>Kratos sends password-recovery codes and one-time login codes through its courier. This page sets the SMTP server those messages use. Account recovery itself is covered in <a data-preview="" href="../mfa-and-recovery/">MFA and recovery</a>.</p>
+<p>Kratos sends password-recovery codes and one-time login codes through its courier. This page sets the SMTP server those messages use. Account recovery itself is covered in <a data-preview="" href="../recovery-and-login-codes/">Account recovery and login codes</a>.</p>
 <p>The management chart always sets a courier block. The default connection is a placeholder, <code>smtps://dummy@example.org:password@localhost:465/</code>, so a fresh install does not deliver mail. Replace it before anyone depends on recovery or a login code.</p>
 <h2 id="set-the-smtp-server">Set the SMTP server</h2>
 <p>Add the courier settings to the operator values and <a data-preview="" href="../../applying-configuration-changes/#apply-a-change">upgrade the release</a>. The <code>kratos</code> application must be <strong>Synced</strong> and <strong>Healthy</strong> before you send a test message.</p>
@@ -6137,7 +6164,7 @@
       <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["announce.dismiss","content.code.copy","navigation.tabs","navigation.path"],"redirect":"../../../redirect.json","search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
       
       
         <script src="../../../javascripts/swagger.js"></script>
