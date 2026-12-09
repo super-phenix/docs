@@ -38,7 +38,10 @@ Follow this guide to enable the disaster recovery option on your cluster. This m
 Enabling this functionality will create a dedicated etcd cluster and migrate the controlplane data to it. During the migration process the controlplane will become read-only, a migration typically only takes a few minutes.
 
 !!! note "Post migration"
-    Once the controlplane is migrated to the dedicated datastore, complete the operation by rebooting your worker nodes via the console.
+    Once the controlplane is migrated to the dedicated datastore, complete the operation by:
+
+    1. Restarting the CSI driver, by clicking on the `Reinstall KaaS Essentials` button on the cluster's UI page (under `Options` top right).
+    1. Rebooting your worker nodes via the console.
 
 ## Restoring or migrating a cluster
 

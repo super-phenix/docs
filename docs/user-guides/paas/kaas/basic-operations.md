@@ -83,7 +83,7 @@ For a GitOps deployment, you can copy and adjust the example below based on your
 
 ### Horizontal scaling
 
-Steps to add nodes to your cluster:
+Steps to add or remove nodes to/from your cluster:
 
 === "Console"
 
@@ -94,6 +94,11 @@ Steps to add nodes to your cluster:
         - Create new node groups using the **Add Group** button. Refer to the [Deploying a cluster](#deploying-a-cluster) section for details.
     4. If you created new node groups, remember to assign them one or more subnets under the **Network Configuration** tab.
     5. Navigate to the last tab (**Network Configuration**) and click **Update** (bottom right).
+
+    If you want to remove nodes you can follow the same steps and either:
+
+    - Decrease the **Number of replicas** field of existing node groups.
+    - Remove a node group by clicking on the bin icon next to it.
 
 === "GitOps"
 
@@ -115,6 +120,11 @@ Steps to add nodes to your cluster:
         bootDisk:
           storage: 30Gi
     ```
+
+    ???+ warning "Deleting a node group"
+        Due to the way ArgoCD currently functions, node groups will not be marked for deletion when removing their specification from the Git.
+        You instead have to set `deployment.replicas` to `0` in order for those nodes to be deleted.
+        You can remove that node group section from your repository afterwards.
 
 ### Vertical scaling
 
