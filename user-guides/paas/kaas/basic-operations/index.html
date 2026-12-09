@@ -6257,7 +6257,7 @@ For a GitOps deployment, you can copy and adjust the example below based on your
 </details>
 <h2 id="scaling-a-cluster">Scaling a cluster</h2>
 <h3 id="horizontal-scaling">Horizontal scaling</h3>
-<p>Steps to add nodes to your cluster:</p>
+<p>Steps to add or remove nodes to/from your cluster:</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Console</label><label for="__tabbed_2_2">GitOps</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
@@ -6272,6 +6272,11 @@ For a GitOps deployment, you can copy and adjust the example below based on your
 <li>If you created new node groups, remember to assign them one or more subnets under the <strong>Network Configuration</strong> tab.</li>
 <li>Navigate to the last tab (<strong>Network Configuration</strong>) and click <strong>Update</strong> (bottom right).</li>
 </ol>
+<p>If you want to remove nodes you can follow the same steps and either:</p>
+<ul>
+<li>Decrease the <strong>Number of replicas</strong> field of existing node groups.</li>
+<li>Remove a node group by clicking on the bin icon next to it.</li>
+</ul>
 </div>
 <div class="tabbed-block">
 <ol>
@@ -6292,6 +6297,12 @@ For a GitOps deployment, you can copy and adjust the example below based on your
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="w">    </span><span class="nt">bootDisk</span><span class="p">:</span>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">      </span><span class="nt">storage</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">30Gi</span>
 </span></code></pre></div></p>
+<details class="warning" open="open">
+<summary>Deleting a node group</summary>
+<p>Due to the way ArgoCD currently functions, node groups will not be marked for deletion when removing their specification from the Git.
+You instead have to set <code>deployment.replicas</code> to <code>0</code> in order for those nodes to be deleted.
+You can remove that node group section from your repository afterwards.</p>
+</details>
 </div>
 </div>
 </div>

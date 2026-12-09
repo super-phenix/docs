@@ -6108,7 +6108,11 @@
 <p>Enabling this functionality will create a dedicated etcd cluster and migrate the controlplane data to it. During the migration process the controlplane will become read-only, a migration typically only takes a few minutes.</p>
 <div class="admonition note">
 <p class="admonition-title">Post migration</p>
-<p>Once the controlplane is migrated to the dedicated datastore, complete the operation by rebooting your worker nodes via the console.</p>
+<p>Once the controlplane is migrated to the dedicated datastore, complete the operation by:</p>
+<ol>
+<li>Restarting the CSI driver, by clicking on the <code>Reinstall KaaS Essentials</code> button on the cluster's UI page (under <code>Options</code> top right).</li>
+<li>Rebooting your worker nodes via the console.</li>
+</ol>
 </div>
 <h2 id="restoring-or-migrating-a-cluster">Restoring or migrating a cluster</h2>
 <div class="admonition info">
