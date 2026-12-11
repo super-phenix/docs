@@ -1,10 +1,8 @@
 # Deployment topology
 
-This page covers how availability zones (AZs) and the management plane can be deployed: storage and virtualization (hyperconverged vs decoupled), and management placement (inside an AZ vs outside).
+This page helps you choose where the **management plane** runs, and whether each availability zone (AZ) is **hyperconverged** or **decoupled**. The [Architecture overview](index.md) defines these terms. Read it first if they are new to you.
 
-## Management plane
-
-The **management plane** operates Superphenix: the **web console**, **GitOps** (e.g. deployment and sync from Git), **bootstrap**, **installation**, and **upgrades**; i.e. the full **lifecycle** of the AZs. It is where operators and tenants interact with the platform and where the declarative state (Git) is applied to the AZs.
+## Management plane {#management-plane}
 
 The management plane can run **inside an AZ** (the same Kubernetes cluster as one of your AZs hosts both workloads and the management components) or on a **dedicated management cluster** that is completely separate. When separate, that management cluster can even run on **another cloud or provider**: you can operate Superphenix AZs in your own datacenters from a management cluster hosted elsewhere, as long as it has the necessary connectivity to the AZs for API and GitOps.
 
@@ -39,12 +37,9 @@ The management plane can run **inside an AZ** (the same Kubernetes cluster as on
 
 ---
 
-## Hyperconverged vs decoupled
+## Hyperconverged vs decoupled {#hyperconverged-vs-decoupled}
 
-AZs can be deployed in two ways:
-
-- **Hyperconverged**: Both **storage** and **workloads** run on the same cluster. Compute and storage share the same nodes. This is the simplest model and is well suited to single-AZ deployments.
-- **Decoupled (traditional)**: **Storage** runs on separate, dedicated clusters; **workload** clusters run on one or more other Kubernetes clusters that consume that storage. Multiple private workload AZs can **share the same storage** backend. This model is useful when you want to run several workload AZs (e.g. in different racks or sites) against a single, shared storage pool.
+You choose a topology for each AZ. The [Architecture overview](index.md#superphenix-clusters) defines both. A hyperconverged AZ is the simplest to run and suits single-AZ deployments. With decoupled clusters, several private workload AZs, for example in different racks or sites, can **share the same storage** backend.
 
 ### Comparison
 
@@ -66,7 +61,7 @@ AZs can be deployed in two ways:
 
 ## Choosing your deployment topology
 
-The combination of AZ mode (hyperconverged or decoupled) and management placement (on an AZ or outside) defines four deployment types. The matrix below summarizes them; the paragraphs that follow help you pick one and clarify what can be changed later.
+The combination of AZ mode (hyperconverged or decoupled) and management placement (on an AZ or outside) defines four deployment types. This section helps you pick one and lists what you can change later.
 
 ### Deployment matrix
 
@@ -74,7 +69,7 @@ The **choice between hyperconverged and decoupled is made per AZ**: you can have
 
 By contrast, **where the management plane runs** (on one of the AZs or on a dedicated management cluster outside all of them) is a **single decision for the whole deployment**.
 
-The matrix below combines the two dimensions (AZ mode and management placement) into four deployment types:
+The matrix below shows the four types:
 
 |  | Management on an AZ | Management outside the AZ |
 |---|---------------------|---------------------------|

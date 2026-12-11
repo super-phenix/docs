@@ -2,9 +2,9 @@
 
 ![Superphenix](assets/spx.svg){ .index-logo }
 
-**Superphenix** (SPX) is an open-source, **cloud-native** project to build a **Cloud Service Provider (CSP)** on your own infrastructure using **Kubernetes**.
+**Superphenix** (SPX) is an open-source, **cloud-native** project to build your own **cloud platform**, or become a **cloud service provider**, on your own infrastructure using **Kubernetes**.
 
-It turns Kubernetes into a platform capable of handling **virtual machines, networking, storage, and software** in the same way cloud providers do. A CSP delivers on-demand compute, storage, and applications across **IaaS**, **PaaS**, and **SaaS**. Superphenix covers those layers so you can offer **resilient**, **high-availability**, **high-performance** services from your own datacenters, grouped into **availability zones** and **regions**.
+It turns Kubernetes into a platform capable of handling **virtual machines, networking, storage, and software** in the same way cloud providers do. A cloud service provider delivers on-demand compute, storage, and applications across **IaaS**, **PaaS**, and **SaaS**. Superphenix covers those layers so you can offer **resilient**, **high-availability**, **high-performance** services from your own datacenters, grouped into **availability zones** and **regions**.
 
 To install a first cluster, see [Getting started](installation/getting-started.md). For complete and advanced deployment paths, see the [deployment guide](installation/deployment-guide/index.md).
 
@@ -62,7 +62,7 @@ For more detail, see [Features](features/index.md).
 ## Who Superphenix is for
 
 - **At scale**: Build a cloud platform across **multiple datacenters and regions**. Deploy several AZs, group them into regions, mirror data and backups between AZs, and operate everything from a single interface.
-- **Single datacenter**: Run one or more AZs in **one datacenter**. Ideal for MSPs, enterprises, or labs that want a full CSP stack without multi-site complexity.
+- **Single datacenter**: Run one or more AZs in **one datacenter**. Ideal for managed service providers, enterprises, or labs that want a full cloud stack without multi-site complexity.
 - **Single rack**: Run in a **single rack** for small actors, labs, or even **at home**. Evaluate the stack, learn the platform, or host a small private cloud on minimal hardware.
 
 If you need **independence** and **total control** of your infrastructure for **SaaS, PaaS and IaaS**, Superphenix should cover most of your use cases.
@@ -71,20 +71,20 @@ If you need **independence** and **total control** of your infrastructure for **
 
 Superphenix was initially built at a **cloud service provider** that wanted more control over its own infrastructure, without having to rely on **proprietary** software and hardware with expensive licenses.
 
-That is why the project aims to provide all the features a CSP needs to serve its customers with the **highest level** of availability and redundancy. Superphenix is designed to be deployed across multiple **datacenters** spread geographically over multiple **continents**.
+That is why the project aims to provide all the features a cloud service provider needs to serve its customers with the **highest level** of availability and redundancy. Superphenix is designed to be deployed across multiple **datacenters** spread geographically over multiple **continents**.
 
 The project authors chose to make it **open source** because we believe it can benefit **organizations of all sizes** that want to build their own cloud platform.
 
 ## Why Kubernetes?
 
-Kubernetes is a container orchestrator, not a VM orchestrator. Using it as the core of a **cloud-native** CSP brings:
+Kubernetes is a container orchestrator, not a VM orchestrator. Using it as the core of a **cloud-native** platform brings:
 
 - **Automation**: Declarative APIs, GitOps, and a single control plane
 - **Unified operations**: Same tooling for scheduling, monitoring, and upgrades
 - **Ecosystem**: **CNI** and **CSI** plugins and operators from the **CNCF** ecosystem already solve many integration problems
-- **Expertise**: Teams that already run Kubernetes can operate the CSP stack with the same mindset
+- **Expertise**: Teams that already run Kubernetes can operate the cloud stack with the same mindset
 
-The trade-off is adapting Kubernetes to VMs, storage, and CSP-style networking. Superphenix does that by combining a multitude of **open source projects** into one coherent, cloud-native platform.
+The trade-off is adapting Kubernetes to VMs, storage, and cloud-style networking. Superphenix does that by combining a multitude of **open source projects** into one coherent, cloud-native platform.
 
 ## Do I need to know Kubernetes?
 
