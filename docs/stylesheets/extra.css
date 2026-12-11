@@ -55,15 +55,6 @@
   fill: currentColor;
 }
 
-/* Slate (dark) theme: invert black logos to white */
-[data-md-color-scheme="slate"] .md-header__button.md-logo img,
-[data-md-color-scheme="slate"] .md-header__button.md-logo svg,
-[data-md-color-scheme="slate"] .md-nav__button.md-logo img,
-[data-md-color-scheme="slate"] .md-nav__button.md-logo svg,
-[data-md-color-scheme="slate"] .md-content img.index-logo,
-[data-md-color-scheme="slate"] .md-typeset img.index-logo {
-  filter: invert(1);
-}
 
 /* Rayshift logo: black in default theme, white in slate */
 .rayshift-logo {
@@ -81,6 +72,9 @@
 .enterprise-support-hero {
   text-align: center;
   margin: 1.5rem 0;
+}
+.md-typeset .enterprise-support-hero p {
+  text-align: center;
 }
 .enterprise-support-hero .rayshift-logo {
   display: block;
