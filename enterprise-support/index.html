@@ -26,7 +26,7 @@
         
       
       
-      <link rel="icon" href="../assets/favicon.svg">
+      <link rel="icon" href="../assets/brand/mark-red.svg">
       <meta name="generator" content="zensical-0.1.6">
     
     
@@ -65,6 +65,8 @@
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
     
+      <link rel="stylesheet" href="../stylesheets/brand.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -81,7 +83,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -103,7 +105,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="./.." title="Documentation" class="md-header__button md-logo" aria-label="Documentation" data-md-component="logo">
       
-  <img src="../assets/spx.svg" alt="Documentation">
+  <img src="../assets/brand/superphenix-red.svg" alt="Documentation">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -134,7 +136,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -144,7 +146,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
@@ -428,7 +430,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="./.." title="Documentation" class="md-nav__button md-logo" aria-label="Documentation" data-md-component="logo">
       
-  <img src="../assets/spx.svg" alt="Documentation">
+  <img src="../assets/brand/superphenix-red.svg" alt="Documentation">
 
     </a>
     Documentation
@@ -5552,6 +5554,23 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Enterprise support
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="././" class="md-nav__link md-nav__link--active">
         
   
@@ -5567,6 +5586,37 @@
   
 
       </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-rayshift-adds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What Rayshift adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -5843,6 +5893,11 @@
                       
                     
                     
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -5854,6 +5909,25 @@
   
     
   
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-rayshift-adds" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What Rayshift adds
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -5880,12 +5954,25 @@
 
 
 <h1 id="enterprise-support">Enterprise support</h1>
+<div class="enterprise-support-hero">
+<p><img alt="Rayshift" class="rayshift-logo" src="../assets/rayshift.svg" /></p>
+</div>
 <p><a href="https://rayshift.net/">Rayshift</a> provides <strong>enterprise support</strong> and commercial offerings for Superphenix: from open source to production-grade operations, migration help, and SLA-backed support.</p>
 <p>Rayshift helps organizations run Superphenix at scale with structured support, incident response, and expertise from the team that built and operates the stack. Options include multi-tenancy, compliance, advanced networking, migration from VMware, and SLA-grade operations.</p>
 <div class="enterprise-support-hero">
-<p><img alt="Rayshift" class="rayshift-logo" src="../assets/rayshift.svg" /></p>
 <p><a class="md-button md-button--primary" href="https://rayshift.net/"><strong>Contact Rayshift for support</strong></a></p>
 </div>
+<h2 id="what-rayshift-adds">What Rayshift adds</h2>
+<p>Superphenix is the open source platform. Rayshift builds on it with the following commercial offerings:</p>
+<ul>
+<li><strong>Administration UI</strong>: a console for operators to administer the platform.</li>
+<li><strong>vGPU</strong>: share a physical GPU between several virtual machines.</li>
+<li><strong>Inference as a Service</strong>: run and serve models on the platform.</li>
+<li><strong>More services and add-ons</strong>: additional services that extend the platform.</li>
+<li><strong>Billing</strong>: charge organizations for what they consume.</li>
+<li><strong>Support</strong>: 24/7 support with a 1-hour SLA, including disaster recovery.</li>
+<li><strong>Migration</strong>: help moving workloads from other platforms, such as VMware.</li>
+</ul>
 
 
 
