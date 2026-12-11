@@ -7,7 +7,7 @@ repo_url = "https://github.com/super-phenix/superphenix"
 repo_name = "super-phenix/superphenix"
 docs_dir = "docs"
 site_dir = "site"
-extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css", "stylesheets/brand.css"]
 extra_javascript = ["javascripts/swagger.js", "javascripts/home-carousel.js"]
 
 nav = [
@@ -231,20 +231,23 @@ targets.include = ["**"]
 [project.theme]
 # variant = "classic"
 custom_dir = "overrides"
-logo = "assets/spx.svg"
-favicon = "assets/favicon.svg"
+logo = "assets/brand/superphenix-red.svg"
+favicon = "assets/brand/mark-red.svg"
+font = { text = "Inter", code = "JetBrains Mono" }
 features = ["announce.dismiss", "content.code.copy", "navigation.tabs", "navigation.path"]
 
 # Light/dark palette toggle (same as Material)
 [[project.theme.palette]]
 scheme = "default"
-primary = "black"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
 scheme = "slate"
-primary = "black"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 
