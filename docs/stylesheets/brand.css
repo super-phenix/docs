@@ -1,0 +1,457 @@
+/*
+ * Superphenix brand theme.
+ * Palette from the brand identity: fire red-orange, ink black, bone, amber.
+ * Headings, navigation and labels use the monospace face; body text stays in Inter.
+ */
+
+:root {
+  --spx-red: #f35731;
+  --spx-red-deep: #a82d0e;
+  --spx-ink: #1a1617;
+  --spx-charcoal: #231e20;
+  --spx-graphite: #443e40;
+  --spx-bone: #e5e1d6;
+  --spx-amber: #f9a11c;
+  --spx-heading-font: var(--md-code-font-family, "JetBrains Mono"), ui-monospace, monospace;
+}
+
+/* ---------- Light: bone paper, ink text ---------- */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #e5e1d7;
+  --md-default-fg-color: #1a1617;
+  --md-default-fg-color--light: #443e40;
+  --md-default-fg-color--lighter: rgba(26, 22, 23, 0.4);
+  --md-default-fg-color--lightest: rgba(26, 22, 23, 0.1);
+
+  --md-primary-fg-color: #1a1617;
+  --md-primary-fg-color--light: #443e40;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #e5e1d6;
+  --md-primary-bg-color--light: rgba(229, 225, 214, 0.7);
+
+  --md-accent-fg-color: #f35731;
+  --md-accent-fg-color--transparent: rgba(243, 87, 49, 0.1);
+  --md-accent-bg-color: #1a1617;
+
+  --md-typeset-color: #1a1617;
+  --md-typeset-a-color: #a82d0e;
+  --md-typeset-mark-color: rgba(249, 161, 28, 0.4);
+  --md-typeset-table-color: rgba(26, 22, 23, 0.14);
+
+  --md-code-bg-color: #ded9cc;
+  --md-code-fg-color: #1a1617;
+  --md-code-hl-color: rgba(249, 161, 28, 0.3);
+  --md-code-hl-color--light: rgba(249, 161, 28, 0.15);
+
+  --md-footer-bg-color: #1a1617;
+  --md-footer-bg-color--dark: #000000;
+  --md-footer-fg-color: #e5e1d6;
+  --md-footer-fg-color--light: rgba(229, 225, 214, 0.78);
+  --md-footer-fg-color--lighter: rgba(229, 225, 214, 0.62);
+
+  /* Darker syntax colors so code stays readable on the bone code background */
+  --md-code-hl-number-color: #a82d0e;
+  --md-code-hl-special-color: #b01e55;
+  --md-code-hl-function-color: #6a3fb0;
+  --md-code-hl-constant-color: #5a3fc0;
+  --md-code-hl-keyword-color: #1f55a8;
+  --md-code-hl-string-color: #1a6b43;
+  --md-code-hl-name-color: var(--md-code-fg-color);
+  --md-code-hl-operator-color: #443e40;
+  --md-code-hl-punctuation-color: #443e40;
+  --md-code-hl-comment-color: #5f585a;
+  --md-code-hl-generic-color: #443e40;
+  --md-code-hl-variable-color: #443e40;
+}
+
+/* ---------- Dark: ink background, bone text ---------- */
+[data-md-color-scheme="slate"] {
+  --md-hue: 350;
+  --md-default-bg-color: #191516;
+  --md-default-bg-color--light: rgba(26, 22, 23, 0.54);
+  --md-default-bg-color--lighter: rgba(26, 22, 23, 0.26);
+  --md-default-bg-color--lightest: rgba(26, 22, 23, 0.07);
+  --md-default-fg-color: #e5e1d6;
+  --md-default-fg-color--light: rgba(229, 225, 214, 0.72);
+  --md-default-fg-color--lighter: rgba(229, 225, 214, 0.34);
+  --md-default-fg-color--lightest: rgba(229, 225, 214, 0.1);
+
+  --md-primary-fg-color: #1a1617;
+  --md-primary-fg-color--light: #443e40;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #e5e1d6;
+  --md-primary-bg-color--light: rgba(229, 225, 214, 0.7);
+
+  --md-accent-fg-color: #f35731;
+  --md-accent-fg-color--transparent: rgba(243, 87, 49, 0.12);
+  --md-accent-bg-color: #1a1617;
+
+  --md-typeset-color: #e5e1d6;
+  --md-typeset-a-color: #f9a11c; /* the site uses amber for text accents in dark mode */
+  --md-typeset-mark-color: rgba(249, 161, 28, 0.3);
+  --md-typeset-table-color: rgba(229, 225, 214, 0.12);
+
+  --md-code-bg-color: #231e20;
+  --md-code-fg-color: #e5e1d6;
+  --md-code-hl-color: rgba(249, 161, 28, 0.25);
+  --md-code-hl-color--light: rgba(249, 161, 28, 0.12);
+
+  --md-footer-bg-color: #131011;
+  --md-footer-bg-color--dark: #0c0a0b;
+  --md-footer-fg-color: #e5e1d6;
+  --md-footer-fg-color--light: rgba(229, 225, 214, 0.78);
+  --md-footer-fg-color--lighter: rgba(229, 225, 214, 0.62);
+  --md-code-hl-comment-color: #a79f9a;
+  --md-code-hl-punctuation-color: #b8b2a6;
+  --md-code-hl-operator-color: #b8b2a6;
+  --md-code-hl-variable-color: #b8b2a6;
+}
+
+::selection {
+  background: rgba(243, 87, 49, 0.35);
+}
+
+/* ---------- Header and tabs: always ink, with the red wordmark ---------- */
+.md-header,
+.md-tabs {
+  background-color: #1a1617;
+  color: #e5e1d6;
+}
+.md-header {
+  box-shadow: none;
+  border-bottom: 1px solid rgba(229, 225, 214, 0.1);
+}
+.md-header[data-md-state="shadow"] {
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.5);
+}
+.md-tabs {
+  border-bottom: 1px solid rgba(229, 225, 214, 0.08);
+}
+.md-tabs__link {
+  font-family: var(--spx-heading-font);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.md-tabs__link:hover,
+.md-tabs__link--active,
+.md-tabs__item--active .md-tabs__link {
+  color: #f35731;
+  opacity: 1;
+}
+.md-header__title {
+  font-family: var(--spx-heading-font);
+}
+.md-search__input {
+  background-color: rgba(229, 225, 214, 0.08);
+}
+.md-search__input:hover {
+  background-color: rgba(229, 225, 214, 0.14);
+}
+
+/* ---------- Typography ---------- */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--spx-heading-font);
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+.md-typeset h1 {
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+.md-typeset h2 {
+  font-weight: 700;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset h3,
+.md-typeset h4 {
+  font-weight: 600;
+}
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: var(--spx-heading-font);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---------- Navigation ---------- */
+.md-nav__title,
+.md-nav--secondary .md-nav__title {
+  font-family: var(--spx-heading-font);
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  font-weight: 600;
+}
+.md-nav__link:hover {
+  color: var(--md-typeset-a-color);
+}
+
+/* ---------- Links, buttons ---------- */
+.md-typeset a:hover {
+  color: #f35731;
+}
+.md-typeset .md-button {
+  font-family: var(--spx-heading-font);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  border-radius: 0.375rem;
+  border: 1px solid #f35731;
+  color: var(--md-typeset-a-color);
+  transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
+}
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  transform: translateY(-1px);
+  color: #1a1617;
+  background-color: #f35731;
+  border-color: #f35731;
+  box-shadow: 0 14px 38px -14px rgba(243, 87, 49, 0.7);
+}
+.md-typeset .md-button--primary {
+  color: #191516;
+  background-color: #f35731;
+  border-color: #f35731;
+}
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  color: #1a1617;
+  background-color: #f9a11c;
+  border-color: #f9a11c;
+}
+
+/* ---------- Cards, tables, code, tabs ---------- */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.375rem;
+  background: #eeebe0;
+  transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li,
+[data-md-color-scheme="slate"] .md-typeset .grid > .card {
+  background: #241f20;
+}
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  border-color: #f35731;
+  box-shadow: 0 16px 40px -22px rgba(243, 87, 49, 0.55);
+  transform: translateY(-2px);
+}
+.md-typeset .grid.cards > ul > li > hr {
+  border-color: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--md-typeset-table-color);
+  border-radius: 0.375rem;
+  background: transparent;
+  box-shadow: none;
+}
+.md-typeset table:not([class]) th {
+  font-family: var(--spx-heading-font);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background-color: rgba(26, 22, 23, 0.06);
+}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background-color: rgba(229, 225, 214, 0.06);
+}
+
+.md-typeset code,
+.md-typeset pre > code {
+  border-radius: 0.4rem;
+}
+.md-typeset .highlight,
+.md-typeset pre {
+  border-radius: 0.375rem;
+}
+
+.md-typeset .tabbed-set > .tabbed-labels > label {
+  font-family: var(--spx-heading-font);
+  font-size: 0.72rem;
+}
+.md-typeset .tabbed-labels > label:hover,
+.md-typeset .tabbed-set > input:checked + label {
+  color: #f35731;
+}
+[data-md-color-scheme="default"] .md-typeset .tabbed-labels > label:hover,
+[data-md-color-scheme="default"] .md-typeset .tabbed-set > input:checked + label {
+  color: var(--spx-red-deep);
+}
+.md-typeset .tabbed-labels::before {
+  background: #f35731;
+}
+
+/* Admonitions: sharper, brand-weighted titles */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.375rem;
+  box-shadow: none;
+  border-width: 1px;
+  border-left-width: 4px;
+}
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font-family: var(--spx-heading-font);
+  font-size: 0.75rem;
+}
+
+/* ---------- Footer ---------- */
+.md-footer-meta {
+  background-color: #131011;
+}
+.md-copyright,
+.md-footer__link {
+  font-family: var(--spx-heading-font);
+  font-size: 0.64rem;
+}
+
+/* ---------- Carousel arrows follow the palette ---------- */
+.md-typeset .spx-carousel__nav {
+  color: #1a1617;
+}
+.md-typeset .spx-carousel__nav[data-tone="dark"] {
+  color: #e5e1d6;
+}
+
+/* ---------- Home logo is red on both schemes ---------- */
+.md-typeset img.index-logo {
+  filter: none;
+}
+
+/* ---------- Search: visible outlined field, as on superphenix.net ---------- */
+.md-search__button {
+  box-sizing: border-box;
+  min-width: 11rem;
+  height: 1.8rem;
+  color: rgba(229, 225, 214, 0.78);
+  background-color: rgba(229, 225, 214, 0.07);
+  border: 1px solid rgba(229, 225, 214, 0.34);
+  border-radius: 0.375rem;
+  font-family: var(--spx-heading-font);
+  font-size: 0.68rem;
+  transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease;
+}
+.md-search__button:hover,
+.md-search__button:focus-visible {
+  color: #e5e1d6;
+  background-color: rgba(229, 225, 214, 0.12);
+  border-color: #f9a11c;
+}
+.md-search__button::before {
+  background-color: currentColor;
+}
+.md-search__button::after {
+  color: rgba(229, 225, 214, 0.6);
+  background-color: transparent;
+  border: 1px solid rgba(229, 225, 214, 0.28);
+  border-radius: 0.25rem;
+}
+.md-search__form {
+  border-radius: 0.375rem;
+}
+
+/* Palette toggle: outlined square like the site's theme switch */
+.md-header__option .md-header__button {
+  border: 1px solid rgba(229, 225, 214, 0.34);
+  border-radius: 0.375rem;
+  padding: 0.3rem;
+  margin: 0 0.4rem;
+  color: #e5e1d6;
+}
+.md-header__option .md-header__button:hover {
+  border-color: #f9a11c;
+}
+
+.md-header {
+  background-color: rgba(25, 21, 22, 0.9);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* ---------- Footer: explicit colors so it reads in both schemes ---------- */
+.md-footer,
+.md-footer-meta {
+  background-color: #131011;
+  color: #e5e1d6;
+}
+.md-copyright,
+.md-copyright__highlight {
+  color: rgba(229, 225, 214, 0.78);
+}
+.md-copyright a,
+.md-footer-meta .md-copyright a,
+.md-footer__link,
+.md-footer__title,
+.md-footer__direction {
+  color: #e5e1d6;
+}
+.md-copyright a:hover,
+.md-footer__link:hover {
+  color: #f35731;
+}
+.md-social__link,
+.md-social__link svg {
+  color: #e5e1d6;
+  fill: currentColor;
+}
+.md-social__link:hover {
+  color: #f35731;
+}
+
+/* ---------- Active navigation item: readable red in light mode ---------- */
+[data-md-color-scheme="default"] .md-nav__link--active,
+[data-md-color-scheme="default"] .md-nav__item .md-nav__link--active {
+  color: var(--spx-red-deep);
+}
+[data-md-color-scheme="default"] .md-nav__item--active > .md-nav__link {
+  color: var(--spx-red-deep);
+}
+[data-md-color-scheme="default"] .md-nav--primary .md-nav__link[for]:hover,
+[data-md-color-scheme="default"] .md-nav__link:hover {
+  color: var(--spx-red-deep);
+}
+[data-md-color-scheme="default"] .md-typeset a:hover {
+  color: #7f2008;
+}
+
+/* ---------- Swagger UI is light-only: give it a bone panel in dark mode ---------- */
+[data-md-color-scheme="slate"] .md-typeset .swagger-ui {
+  background: #e5e1d7;
+  color: #1a1617;
+  border-radius: 0.375rem;
+  padding: 1rem 1.25rem;
+}
+
+/* The footer link is typeset by .md-footer-meta.md-typeset; win the specificity contest. */
+.md-footer-meta.md-typeset a,
+.md-footer-meta.md-typeset a:not(:hover) {
+  color: #e5e1d6 !important;
+}
+.md-footer-meta.md-typeset a:hover {
+  color: #f35731 !important;
+}
+
+/* Swagger's Authorize button is pale green on a light panel by default */
+.md-typeset .swagger-ui .btn.authorize,
+.md-typeset .swagger-ui .btn.authorize span {
+  color: #1a6b43;
+}
+.md-typeset .swagger-ui .btn.authorize {
+  border-color: #1a6b43;
+}
+.md-typeset .swagger-ui .btn.authorize svg {
+  fill: #1a6b43;
+}

@@ -11,7 +11,7 @@ links:
 
 # Why we created Superphenix
 
-![Superphenix](../../assets/spx.svg){ .index-logo }
+![Superphenix](../../assets/brand/superphenix-red.svg){ .index-logo }
 
 At the end of 2023, a small cloud provider in France, Agora Calycé, decided to rebuild its infrastructure. Almost everything customers ran on sat on software the company did not own: VMware, NetApp, Veeam, Microsoft, and others. Those products work. The problem was depending on them for the whole business.
 
