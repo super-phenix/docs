@@ -101,6 +101,7 @@ nav = [
         { "Overview" = "user-guides/paas/kaas/index.md" },
         { "Basic operations" = "user-guides/paas/kaas/basic-operations.md" },
         { "Advanced configuration" = "user-guides/paas/kaas/advanced-configuration.md" },
+        { "GPU workloads" = "user-guides/paas/kaas/gpu.md" },
         { "Disaster recovery" = "user-guides/paas/kaas/disaster-recovery.md" },
         { "Network configuration" = "user-guides/paas/kaas/network-configuration.md" },
       ]}
