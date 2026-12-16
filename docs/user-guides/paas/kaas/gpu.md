@@ -12,7 +12,7 @@ You can either dedicate an entire GPU to each node in a node group using `passth
     3. Navigate to the last tab (**Network Configuration**) and confirm cluster creation or modification.
 
 === "GitOps"
-    1. Add the desired devices under `<cluster-name>.workers.instances.template.gpus` (see example below).
+    1. Add the desired devices under `<cluster-name>.workers.instances.<node-group>.template.gpus` (see example below).
     2. Commit and push the changes.
     3. Go to the your project's page on the selfservice ArgoCD and synchronize the changes.
 
